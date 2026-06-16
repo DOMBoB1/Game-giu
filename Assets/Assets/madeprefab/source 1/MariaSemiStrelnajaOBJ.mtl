@@ -1,0 +1,24 @@
+# Blender 4.0.2 MTL File: 'MariaSemiStrelnaja.blend'
+# www.blender.org
+
+newmtl BASA
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Mykhailo Koval/Desktop/office/my/sk/oakDark.jpg
+map_Bump -bm 1.000000 C:/Users/Mykhailo Koval/Desktop/office/my/sk/NormalMapWood.png
+
+newmtl Material
+Ns 313.135864
+Ka 0.761658 0.761658 0.761658
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd C:/Users/Mykhailo Koval/Desktop/office/my/sk/albedoMaria.jpg
+map_Bump -bm 1.000000 C:/Users/Mykhailo Koval/Desktop/office/my/sk/NormalMapMaria.jpg

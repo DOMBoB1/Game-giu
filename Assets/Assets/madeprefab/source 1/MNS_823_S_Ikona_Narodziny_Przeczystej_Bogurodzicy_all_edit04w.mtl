@@ -1,0 +1,57 @@
+# Blender MTL File: 'None'
+# Material Count: 5
+
+newmtl MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv.000
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.0 0.0 0.0
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv_edit03w_u1_v1.jpeg
+
+newmtl MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.0 0.0 0.0
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv_edit03w_u2_v1.jpeg
+
+newmtl MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.0 0.0 0.0
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv_edit03w_u1_v2.jpeg
+
+newmtl MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.0 0.0 0.0
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd MNS_823_S_Ikona_Narodziny_Przeczystej_Bogurodzicy_oltarz_uv_edit03w_u2_v2.jpeg
+
+newmtl defaultMat
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.000000 0.000000 0.000000
+Ke 0.0 0.0 0.0
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd MNS_823_S_Ikona_tyl+kolumny_edit01w.bmp

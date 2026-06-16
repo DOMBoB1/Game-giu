@@ -1,0 +1,26 @@
+#
+# Wrap
+#
+# Materials for the file "B9215.obj"
+#
+
+
+newmtl _image
+   illum 1
+   d 1
+   Ns 0.125
+   sharpness 60
+   Ni 1
+   map_Kd_wrapU Clamp
+   map_Kd_wrapV Clamp
+   map_Kd_magFilter Linear
+   map_Kd B9215_image.png
+
+newmtl default
+   illum 1
+   d 1
+   Ns 6
+   sharpness 60
+   Ni 1
+
+# end of file
