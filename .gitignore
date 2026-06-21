@@ -7,3 +7,44 @@
 .vs/
 *.csproj
 *.sln
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Unity local user settings
+[Uu]ser[Ss]ettings/
+
+# Unity recovery scenes
+Assets/_Recovery/
+Assets/_Recovery.meta
+
+# Unity upgrade logs
+UpgradeLog*.htm
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs / crash files
+*.log
+sysinfo.txt
+*.stackdump
